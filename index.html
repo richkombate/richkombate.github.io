@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gountande Kombate, data et IA</title>
+<meta name="description" content="Portfolio de Gountande Kombate, étudiant en Master 2 IA et Big Data à Lomé : tableaux de bord en ligne, data warehouse, machine learning, vision par ordinateur et traduction éwé.">
+<meta property="og:title" content="Gountande Kombate, data et IA">
+<meta property="og:description" content="Cinq projets de données et d'IA, avec leurs résultats mesurés et leurs tableaux de bord en ligne.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://richkombate.github.io/">
+<meta property="og:image" content="https://richkombate.github.io/images/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://richkombate.github.io/">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="polices/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="saut" href="#projets">Aller aux projets</a>
+
+<header class="accueil">
+  <nav class="bande" aria-label="Navigation principale">
+    <a class="nom" href="#">Gountande Kombate</a>
+    <a href="#projets">Projets</a>
+    <a href="#parcours">Parcours</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="bande ouverture">
+    <div class="intro">
+      <h1>Je construis des tableaux de bord et des modèles d'IA, de la donnée brute à la mise en ligne.</h1>
+      <p>Étudiant en Master 2 Intelligence artificielle et Big Data à l'École Polytechnique de Lomé, en partenariat avec l'UTBM (France). Ouvert aux stages et aux collaborations.</p>
+      <p class="actions"><a class="bouton" href="#projets">Voir les projets</a> <a class="lien" href="https://github.com/richkombate">Profil GitHub</a></p>
+    </div>
+    <a class="ecrans" href="https://richkombate.github.io/hospital-dwh/" aria-label="Ouvrir le tableau de bord du CHU Baobab Atlantique">
+      <img class="derriere" src="images/hopital-palmares.webp" width="1360" height="860" alt="">
+      <img class="devant" src="images/hopital.webp" width="1360" height="860" alt="Page d'accueil du tableau de bord hospitalier : 47 900 consultations, 12 474 patients et 2,80 milliards de FCFA en 2026">
+    </a>
+  </div>
+</header>
+
+<main>
+<section id="projets" class="bande">
+  <h2>Cinq projets, cinq questions</h2>
+  <p class="chapeau">Chaque projet part d'une question et finit par un résultat mesuré. Le code de tous est public.</p>
+
+  <article class="projet phare">
+    <a class="image peche" href="https://richkombate.github.io/hospital-dwh/"><img src="images/hopital-palmares.webp" width="1360" height="860" loading="lazy" alt="Page Palmarès du tableau de bord : novembre est le mois le plus affluent, les Urgences sont le département de l'année"></a>
+    <div class="texte">
+      <p class="sujet">CHU Baobab Atlantique, data warehouse hospitalier</p>
+      <h3>Quel mois, quel département et quel médecin ont marqué l'année d'un hôpital ?</h3>
+      <p>Des fichiers de cinq formats et un flux temps réel sont nettoyés, réunis dans un data warehouse PostgreSQL en étoile, puis présentés dans un tableau de bord de huit pages, filtrable par mois, trimestre et département.</p>
+      <dl>
+        <div><dt>consultations analysées</dt><dd>47 900</dd></div>
+        <div><dt>types d'anomalies détectés et traités</dt><dd>10</dd></div>
+        <div><dt>dashboards Metabase en complément</dt><dd>6</dd></div>
+      </dl>
+      <p class="note">Hôpital fictif, données simulées.</p>
+      <p class="outils">Python, PostgreSQL, Kafka, MongoDB, Metabase, Docker, JavaScript</p>
+      <p class="actions"><a class="bouton" href="https://richkombate.github.io/hospital-dwh/">Ouvrir le tableau de bord</a> <a class="lien" href="https://github.com/richkombate/hospital-dwh">Voir le code</a></p>
+    </div>
+  </article>
+
+  <article class="projet">
+    <a class="image nuit" href="https://richkombate.github.io/atlas-supply-rfm-pareto/"><img src="images/atlas.webp" width="1280" height="848" loading="lazy" alt="Indicateurs et courbe de Lorenz d'Atlas Supply : 20 % des clients réalisent 72,2 % du chiffre d'affaires"></a>
+    <div class="texte">
+      <p class="sujet">Atlas Supply, valeur client et rétention</p>
+      <h3>Quels clients font le chiffre d'affaires, et lesquels sont en train de partir ?</h3>
+      <p>Segmentation RFM, analyse de Pareto et modèle de churn validé sur une période que le modèle n'avait pas vue. Chaque client en alerte reçoit une raison, une action et une priorité.</p>
+      <dl>
+        <div><dt>du chiffre d'affaires vient de 20 % des clients</dt><dd>72 %</dd></div>
+        <div><dt>d'AUC pour le modèle de churn</dt><dd>0,88</dd></div>
+      </dl>
+      <p class="note">Entreprise fictive, données simulées : 500 clients sur 24 mois.</p>
+      <p class="outils">Python, scikit-learn, PostgreSQL, Metabase, Plotly, Docker</p>
+      <p class="actions"><a class="bouton" href="https://richkombate.github.io/atlas-supply-rfm-pareto/">Ouvrir le tableau de bord</a> <a class="lien" href="https://github.com/richkombate/atlas-supply-rfm-pareto">Voir le code</a></p>
+    </div>
+  </article>
+
+  <article class="projet">
+    <a class="image ciel" href="https://github.com/richkombate/weathergrid-ai"><img src="images/weathergrid.webp" width="1500" height="668" loading="lazy" alt="Cartes de température de la Bretagne estimées par cinq méthodes, et carte d'incertitude du krigeage"></a>
+    <div class="texte">
+      <p class="sujet">WeatherGrid AI, interpolation météo</p>
+      <h3>Peut-on estimer la température là où il n'y a pas de capteur ?</h3>
+      <p>Cinq méthodes comparées sur 39 sites de Bretagne et une année de données horaires. Random Forest réduit l'erreur de 22 % face à l'interpolation simple (IDW). Le krigeage, méthode géostatistique classique, fait presque aussi bien.</p>
+      <dl>
+        <div><dt>d'erreur moyenne sur des stations jamais vues</dt><dd>0,50 °C</dd></div>
+        <div><dt>méthodes comparées</dt><dd>5</dd></div>
+      </dl>
+      <p class="note">Séries de réanalyse Open-Meteo, 2024. La démo en ligne utilise un petit jeu d'exemple : ses chiffres diffèrent de ceux de l'étude.</p>
+      <p class="outils">Python, scikit-learn, LightGBM, PyKrige, Streamlit, pytest</p>
+      <p class="actions"><a class="bouton" href="https://github.com/richkombate/weathergrid-ai">Voir le code et l'étude</a> <a class="lien" href="https://richkombate.github.io/weathergrid-ai/">Ouvrir la démo</a></p>
+    </div>
+  </article>
+
+  <article class="projet">
+    <a class="image feuille" href="https://github.com/richkombate/EcoVision-AI"><img src="images/ecovision.webp" width="1360" height="573" loading="lazy" alt="Déchets détectés dans l'herbe et les feuilles : vérité terrain, méthode OpenCV, YOLO détection et YOLO segmentation côte à côte"></a>
+    <div class="texte">
+      <p class="sujet">EcoVision AI, détection de déchets</p>
+      <h3>Une caméra peut-elle repérer les déchets abandonnés ?</h3>
+      <p>Détection et segmentation de déchets sur de vraies photos, avec des tests de robustesse au flou, au bruit et à la lumière. YOLO11 dépasse très nettement une méthode OpenCV sans apprentissage. Reconnaître le type exact de déchet reste difficile (mAP de 0,23).</p>
+      <dl>
+        <div><dt>de mAP@0,5 pour repérer un déchet, contre 0,02 avec OpenCV</dt><dd>0,43</dd></div>
+        <div><dt>photos de test</dt><dd>214</dd></div>
+      </dl>
+      <p class="note">Jeu de données public TACO.</p>
+      <p class="outils">Python, PyTorch, YOLO11, OpenCV, Streamlit, pytest</p>
+      <p class="actions"><a class="bouton" href="https://github.com/richkombate/EcoVision-AI">Voir le code</a></p>
+    </div>
+  </article>
+
+  <article class="projet">
+    <a class="image menthe" href="https://github.com/richkombate/miagbe_traduction_eng_fr_ewe-"><img src="images/miagbe.webp" width="1360" height="1038" loading="lazy" alt="Score BLEU par direction de traduction : MiaGbe dépasse le modèle NLLB de base dans les six directions"></a>
+    <div class="texte">
+      <p class="sujet">MiaGbe, traducteur français, anglais, éwé</p>
+      <h3>Comment mieux traduire l'éwé, une langue peu dotée en données ?</h3>
+      <p>Le modèle NLLB-200 de Meta est affiné avec LoRA, puis servi par une API et une interface web, avec reconnaissance et synthèse vocales. Il progresse dans les six directions de traduction.</p>
+      <dl>
+        <div><dt>point BLEU en moyenne sur FLORES-200</dt><dd>+1,24</dd></div>
+        <div><dt>directions améliorées sur 6</dt><dd>6</dd></div>
+      </dl>
+      <p class="note">Projet de groupe de Master 1, à cinq.</p>
+      <p class="outils">Python, NLLB-200, LoRA, Whisper, FastAPI, React</p>
+      <p class="actions"><a class="bouton" href="https://github.com/richkombate/miagbe_traduction_eng_fr_ewe-">Voir le code</a></p>
+    </div>
+  </article>
+</section>
+
+<section id="parcours" class="fond">
+  <div class="bande deux">
+    <div>
+      <h2>Parcours</h2>
+      <ul class="etapes">
+        <li><b>Master Intelligence artificielle et Big Data</b><span>École Polytechnique de Lomé, avec l'UTBM. Master 2 en cours.</span></li>
+        <li><b>Crunch Innovation Time</b><span>Participation, École Polytechnique de Lomé, 2026.</span></li>
+        <li><b>Enseignant de mathématiques</b><span>Collège CSPL Karinga-Emabel, 2024-2025.</span></li>
+        <li><b>Python pour la data science</b><span>Formation, décembre 2024.</span></li>
+        <li><b>Licence de mathématiques</b><span>Université de Lomé.</span></li>
+      </ul>
+      <p class="langues"><b>Langues</b> Français, anglais (B1), moba, éwé</p>
+    </div>
+    <div>
+      <h2>Compétences</h2>
+      <dl class="competences">
+        <div><dt>Ingénierie de données</dt><dd>Python, pandas, SQL, PostgreSQL, MongoDB, Kafka, PySpark, Docker</dd></div>
+        <div><dt>Tableaux de bord</dt><dd>Metabase, Plotly, Streamlit, sites web interactifs</dd></div>
+        <div><dt>Machine learning</dt><dd>scikit-learn, LightGBM, validation spatiale et temporelle</dd></div>
+        <div><dt>Deep learning</dt><dd>PyTorch, YOLO, LoRA, NLLB-200</dd></div>
+        <div><dt>Applications</dt><dd>FastAPI, Flask, React, pytest, Git et GitHub</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="bande">
+    <h2>Un stage ou un projet à me proposer ?</h2>
+    <p>Je suis à Lomé, au Togo. Mes coordonnées sont sur mon profil GitHub.</p>
+    <p class="actions"><a class="bouton" href="https://github.com/richkombate">Me contacter via GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
